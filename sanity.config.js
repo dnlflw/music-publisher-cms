@@ -6,8 +6,8 @@ export default defineConfig({
   name: 'default',
   title: 'Music Publisher CMS',
 
-  projectId: 'your-project-id',
-  dataset: 'production',
+  projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID,
+  dataset: process.env.NEXT_PUBLIC_SANITY_DATASET,
 
   plugins: [deskTool()],
 
